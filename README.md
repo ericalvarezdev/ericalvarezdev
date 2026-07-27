@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Eric Álvarez 👋
 
-<!--
-**ericalvarezdev/ericalvarezdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student at the Universitat Politècnica de Catalunya (UPC)
 
-Here are some ideas to get you started:
+💻 Passionate about Backend Development, APIs, Data Analysis and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌍 Exchange student at Soongsil University (Seoul, South Korea).
+
+## 🚀 Currently Learning
+
+- Python
+- FastAPI
+- REST APIs
+- SQL & PostgreSQL
+- React
+- Docker
+- Artificial Intelligence
+
+## 📂 Featured Projects
+
+I'm currently building and improving several projects that will be published here, including:
+
+- 📊 AI-Powered Data Analysis Platform
+- ⚡ Student Management REST API
+- 🌦️ Weather API
+- 🕸️ Web Scraper
+- 📈 Data Analysis with Pandas
